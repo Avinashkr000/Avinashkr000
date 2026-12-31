@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=280&text=Avinash%20Kumar&fontSize=78&color=0:020024,30:090979,60:00d4ff,100:020024&stroke=00d4ff&strokeWidth=3&fontColor=ffffff&animation=fadeIn&desc=Backend%20Developer%20|%20Fintech%20Systems%20|%20Golang%20and%20AWS&descSize=22&descAlignY=78&descColor=a0f0ff" width="100%" alt="Avinash Kumar, Backend Developer, Fintech Systems, Golang and AWS" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=00D4FF&center=true&vCenter=true&repeat=true&width=750&lines=Backend+Developer+%40+Dhanly+(Orin+Fintech);Sole+Developer+for+3+Brands;Payments+%7C+Credit+Bureau+%7C+Risk+Automation;Golang+%7C+React+%7C+MySQL+%7C+AWS)](https://github.com/Avinashkr000)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=00D4FF&center=true&vCenter=true&repeat=true&width=750&lines=Backend+Developer+%40+Orin+Fintech;Sole+Developer+for+3+Brands;Payments+%7C+Credit+Bureau+%7C+Risk+Automation;Golang+%7C+React+%7C+MySQL+%7C+AWS)](https://github.com/Avinashkr000)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avinash-fintech/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ak749299.ak@gmail.com)
@@ -12,7 +12,7 @@
 
 ## About me
 
-I build fintech and lending systems. Right now I am the **only developer for 3 brands** at **Dhanly (Orin Fintech)**, working across Go APIs, the React frontend and every third-party integration in between.
+I build fintech and lending systems. Right now I am the **only developer for 3 brands** at **Orin Fintech**: [Dhanly](https://dhanly.in), [Rupezi](https://rupezi.in) and [OrinMoney](https://orinmoney.in), working across Go APIs, the React frontend and every third-party integration in between.
 
 ```go
 package main
@@ -30,7 +30,7 @@ type Developer struct {
 var avinash = Developer{
 	Name:     "Avinash Kumar",
 	Role:     "Backend Developer",
-	Company:  "Dhanly (Orin Fintech)",
+	Company:  "Orin Fintech",
 	Brands:   3,
 	TeamSize: 1,
 	Stack:    []string{"Golang", "React.js", "MySQL", "Redis", "AWS", "Docker"},
@@ -40,7 +40,7 @@ var avinash = Developer{
 
 ## What I work on
 
-### Dhanly (Orin Fintech) · Jul 2026 – Present
+### Orin Fintech (Dhanly, Rupezi, OrinMoney) · Jul 2026 – Present
 
 | Area | What I built |
 |---|---|
